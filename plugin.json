@@ -1,0 +1,17 @@
+{
+  "name": "tst-flaky-test-quarantine-repair",
+  "displayName": "Triaging, Quarantining, and Permanently Fixing Flaky CI Tests (Phân loại, cách ly và sửa triệt để Flaky Test trên CI)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/tst-flaky-test-quarantine-repair",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Triaging, Quarantining, and Permanently Fixing Flaky CI Tests | Phân loại, cách ly và sửa triệt để Flaky Test trên CI - Khôi phục độ tin cậy của CI bằng cách phân loại nhanh flaky",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply tst-flaky-test-quarantine-repair (Phân loại, cách ly và sửa triệt để Flaky Test trên CI) to my current task",
+    "Validate inputs and checklist for tst-flaky-test-quarantine-repair"
+  ]
+}
